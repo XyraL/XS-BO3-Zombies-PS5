@@ -1,0 +1,1 @@
+Based on Apparition 1.6.0.9 by CF4_99, https://github.com/CF4x99/Apparition commit 307e94c1b1d6537ba7a2a71b32a22d563d3ea25c

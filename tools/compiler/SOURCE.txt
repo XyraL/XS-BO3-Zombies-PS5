@@ -1,0 +1,1 @@
+https://github.com/Tazhys/loadstone commit fcf34c4204697a090bc4774274bec9c02fea62b4, folder source/compiler, GPL-3.0

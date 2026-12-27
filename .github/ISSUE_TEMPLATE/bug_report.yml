@@ -1,0 +1,25 @@
+name: Problem report
+description: The menu didn't load, or something in it doesn't work
+body:
+  - type: input
+    id: firmware
+    attributes: { label: PS5 firmware, placeholder: "14.40" }
+    validations: { required: true }
+  - type: input
+    id: game
+    attributes: { label: Game title ID and version, placeholder: "CUSA02290, 01.00" }
+    validations: { required: true }
+  - type: input
+    id: loader
+    attributes: { label: Jailbreak and ELF loader, placeholder: "nexHEN 1.50, kstuff" }
+    validations: { required: true }
+  - type: input
+    id: map
+    attributes: { label: Map and game mode, placeholder: "Shadows of Evil, solo" }
+  - type: textarea
+    id: what
+    attributes: { label: "What happened?", description: "Include the menu option you used and any error text." }
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes: { label: Log, description: "Paste the newest /data/xyralscripts/bo3-loader log from the PS5.", render: text }

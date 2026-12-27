@@ -1,0 +1,6 @@
+*.elf
+*.gscc
+*.log
+ps5-log.txt
+__pycache__/
+out/
