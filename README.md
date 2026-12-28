@@ -1,4 +1,4 @@
-<h1 align="center">XS-BO3-Zombies-PS5</h1>
+<h1 align="center">Black Ops III Zombies Mod Menu for PS5 (BO3)</h1>
 
 <p align="center">A <strong>Black Ops III Zombies</strong> mod menu for jailbroken <strong>PS5</strong> consoles. Send one file from your PC at the main menu, start a match, open the menu.</p>
 
@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/XyraL/XS-BO3-Zombies-PS5/releases">Download</a> &nbsp;·&nbsp;
+  <a href="https://xyralscripts.dev/xs-bo3-zombies-ps5">Website</a> &nbsp;·&nbsp;
   <a href="#how-to-inject-it">How to inject it</a> &nbsp;·&nbsp;
   <a href="#controls">Controls</a> &nbsp;·&nbsp;
   <a href="#problems">Problems</a> &nbsp;·&nbsp;
